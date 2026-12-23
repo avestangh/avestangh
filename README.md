@@ -1,7 +1,7 @@
 # Hi, I'm Anahita Ghobakhloo
  Welcome to my personal github profile!
 
-**PhD student in Water Resources Management Engineering and Climate Adaptation**
+**Research Scholar in Water Resources Management Engineering and Climate Adaptation**
 Catania, Italy
 
 My research focuses on **water resources, hydrology, reservoir Performance, Regional SRY Model and climate change impacts on water systems**, with experience in hydrological assessment, drought, water storage operations, and data-driven modeling. Researcher at the intersection of climate projections, hydrological modelling, and climate-resilient water resources management. Create a specific Research Focus for Myself : 
